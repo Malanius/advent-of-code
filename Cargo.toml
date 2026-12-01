@@ -13,6 +13,7 @@ common = { path = "advent_of_code/common" }
 clap = { version = "4.5.53", features = ["derive"] }
 claim = "0.5.0"
 simplelog = { version = "^0.12.2", features = ["paris"] }
+log = "0.4.29"
 
 [workspace.lints.clippy]
 all = { level = "warn", priority = -1 }

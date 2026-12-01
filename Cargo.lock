@@ -59,6 +59,7 @@ dependencies = [
  "claim",
  "clap",
  "common",
+ "log",
  "simplelog",
 ]
 
@@ -69,6 +70,7 @@ dependencies = [
  "claim",
  "clap",
  "common",
+ "log",
  "simplelog",
 ]
 

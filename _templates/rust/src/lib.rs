@@ -1,11 +1,15 @@
+use log::debug;
+
 pub type Input = Vec<isize>;
 
 #[must_use]
 pub fn parse_input(puzzle_input: &str) -> Input {
-    puzzle_input
+    let input = puzzle_input
         .lines()
         .map(|line| line.parse().unwrap())
-        .collect()
+        .collect();
+    debug!("parsed input: {input:?}");
+    input
 }
 
 #[must_use]

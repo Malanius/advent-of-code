@@ -1,4 +1,4 @@
-use simplelog::debug;
+use log::debug;
 use std::ops::RangeInclusive;
 
 type PuzzleInput = Vec<RangeInclusive<isize>>;

@@ -1,4 +1,4 @@
-use simplelog::debug;
+use log::debug;
 
 const INITIAL_STARTING_POSITION: isize = 50;
 const DIAL_SIZE: isize = 100;
