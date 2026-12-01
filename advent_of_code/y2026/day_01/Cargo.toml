@@ -7,7 +7,7 @@ edition = "2024"
 common = { workspace = true }
 
 [dev-dependencies]
-claim = { workspace = true }
+claims = { workspace = true }
 
 [lints]
 workspace = true

@@ -8,7 +8,7 @@ clap = { workspace = true }
 simplelog = { workspace = true }
 
 [dev-dependencies]
-claim = { workspace = true }
+claims = { workspace = true }
 
 [lints]
 workspace = true

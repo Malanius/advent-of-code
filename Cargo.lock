@@ -56,7 +56,7 @@ dependencies = [
 name = "aoc_2025_day_01"
 version = "0.1.0"
 dependencies = [
- "claim",
+ "claims",
  "clap",
  "common",
  "log",
@@ -67,7 +67,7 @@ dependencies = [
 name = "aoc_2025_day_02"
 version = "0.1.0"
 dependencies = [
- "claim",
+ "claims",
  "clap",
  "common",
  "log",
@@ -78,24 +78,15 @@ dependencies = [
 name = "aoc_2026_day_01"
 version = "0.1.0"
 dependencies = [
- "claim",
+ "claims",
  "common",
 ]
 
 [[package]]
-name = "autocfg"
-version = "1.0.1"
+name = "claims"
+version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cdb031dd78e28731d87d56cc8ffef4a8f36ca26c38fe2de700543e627f8a464a"
-
-[[package]]
-name = "claim"
-version = "0.5.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f81099d6bb72e1df6d50bb2347224b666a670912bb7f06dbe867a4a070ab3ce8"
-dependencies = [
- "autocfg",
-]
+checksum = "bba18ee93d577a8428902687bcc2b6b45a56b1981a1f6d779731c86cc4c5db18"
 
 [[package]]
 name = "clap"
@@ -147,7 +138,7 @@ checksum = "b05b61dc5112cbb17e4b6cd61790d9845d13888356391624cbe7e41efeac1e75"
 name = "common"
 version = "0.1.0"
 dependencies = [
- "claim",
+ "claims",
  "clap",
  "simplelog",
 ]
