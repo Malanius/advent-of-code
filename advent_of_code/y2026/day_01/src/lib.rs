@@ -1,7 +1,9 @@
 use common::itertools::count_iter;
 
+pub type Input = Vec<usize>;
+
 #[must_use]
-pub fn parse_input(puzzle_input: &str) -> Vec<usize> {
+pub fn parse_input(puzzle_input: &str) -> Input {
     puzzle_input
         .lines()
         .map(|line| line.parse::<usize>().unwrap())
@@ -24,13 +26,13 @@ fn get_top_counts(data: &[usize], top: bool, n: usize) -> Vec<(usize, usize)> {
 }
 
 #[must_use]
-pub fn part1(data: &[usize]) -> usize {
+pub fn part1(data: &Input) -> usize {
     let top_3 = get_top_counts(data, true, 3);
     top_3.iter().map(|(id, _)| *id).product()
 }
 
 #[must_use]
-pub fn part2(data: &[usize]) -> usize {
+pub fn part2(data: &Input) -> usize {
     let bot_3: Vec<_> = get_top_counts(data, false, 3);
     bot_3.iter().map(|(id, _)| *id).product()
 }
