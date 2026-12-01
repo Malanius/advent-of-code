@@ -9,7 +9,7 @@ pub fn parse_input(puzzle_input: &str) -> Vec<usize> {
 }
 
 #[must_use]
-pub fn part1(data: &Vec<usize>) -> usize {
+pub fn part1(data: &[usize]) -> usize {
     let counts = count_iter(data.iter());
     let mut sorted: Vec<_> = counts.iter().collect();
     sorted.sort_by(|a, b| b.1.cmp(a.1));
@@ -19,6 +19,6 @@ pub fn part1(data: &Vec<usize>) -> usize {
 }
 
 #[must_use]
-pub fn part2(data: &Vec<usize>) -> isize {
+pub fn part2(data: &[usize]) -> isize {
     0
 }
