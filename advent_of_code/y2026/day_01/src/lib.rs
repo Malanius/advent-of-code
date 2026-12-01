@@ -36,3 +36,30 @@ pub fn part2(data: &Input) -> usize {
     let bot_3: Vec<_> = get_top_counts(data, false, 3);
     bot_3.iter().map(|(id, _)| *id).product()
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const EXAMPLE_INPUT: &str = include_str!("../example.txt");
+
+    #[test]
+    fn parse_example() {
+        assert_eq!(
+            parse_input(EXAMPLE_INPUT),
+            vec![
+                57, 57, 55, 57, 76, 78, 57, 45, 43, 78, 43, 76, 43, 78, 57, 45, 57, 76, 43, 43, 76
+            ]
+        );
+    }
+
+    #[test]
+    fn part1_example() {
+        assert_eq!(part1(&parse_input(EXAMPLE_INPUT)), 186_276);
+    }
+
+    #[test]
+    fn part2_example() {
+        assert_eq!(part2(&parse_input(EXAMPLE_INPUT)), 193_050);
+    }
+}
