@@ -11,7 +11,7 @@ pub fn parse_input(puzzle_input: &str) -> Input {
 }
 
 fn get_top_counts(data: &[usize], top: bool, n: usize) -> Vec<(usize, usize)> {
-    let counts = count_iter(data.iter());
+    let counts = count_iter(data);
     let mut sorted: Vec<_> = counts.iter().collect();
     if top {
         sorted.sort_by(|a, b| b.1.cmp(a.1));
