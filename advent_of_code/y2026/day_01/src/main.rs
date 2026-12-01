@@ -15,7 +15,7 @@ struct Args {
     verbose: bool,
 }
 
-fn solve(puzzle_input: &str) -> (usize, isize) {
+fn solve(puzzle_input: &str) -> (usize, usize) {
     let data = parse_input(puzzle_input);
     let result1 = perf!(part1(&data));
     let result2 = perf!(part2(&data));

@@ -23,10 +23,10 @@ fn test_part1_data() {
     assert_eq!(part1(&parse_input(DATA_INPUT)), 164_978_112);
 }
 
-// #[test]
-// fn test_part2_example() {
-//     panic!("not implemented");
-// }
+#[test]
+fn test_part2_example() {
+    assert_eq!(part2(&parse_input(EXAMPLE_INPUT)), 193_050);
+}
 
 // #[test]
 // fn test_part2_data() {
