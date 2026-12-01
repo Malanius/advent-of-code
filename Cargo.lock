@@ -77,9 +77,7 @@ name = "aoc_2026_day_01"
 version = "0.1.0"
 dependencies = [
  "claim",
- "clap",
  "common",
- "simplelog",
 ]
 
 [[package]]
