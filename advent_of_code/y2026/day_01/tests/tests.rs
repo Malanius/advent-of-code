@@ -13,15 +13,15 @@ fn test_parse_example() {
     );
 }
 
-// #[test]
-// fn test_part1_example() {
-//     panic!("not implemented");
-// }
+#[test]
+fn test_part1_example() {
+    assert_eq!(part1(&parse_input(EXAMPLE_INPUT)), 186_276);
+}
 
-// #[test]
-// fn test_part1_data() {
-//     panic!("not implemented");
-// }
+#[test]
+fn test_part1_data() {
+    assert_eq!(part1(&parse_input(DATA_INPUT)), 164_978_112);
+}
 
 // #[test]
 // fn test_part2_example() {
