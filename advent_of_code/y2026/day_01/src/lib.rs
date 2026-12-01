@@ -1,6 +1,6 @@
 #[must_use]
 pub fn parse_input(puzzle_input: &str) -> Vec<isize> {
-    vec![]
+    return puzzle_input.lines().map(|line| line.parse::<isize>().unwrap()).collect();
 }
 
 #[must_use]

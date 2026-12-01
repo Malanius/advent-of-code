@@ -5,7 +5,12 @@ static DATA_INPUT: &str = include_str!("../data.txt");
 
 #[test]
 fn test_parse_example() {
-   panic!("not implemented"); 
+    assert_eq!(
+        parse_input(EXAMPLE_INPUT),
+        vec![
+            57, 57, 55, 57, 76, 78, 57, 45, 43, 78, 43, 76, 43, 78, 57, 45, 57, 76, 43, 43, 76
+        ]
+    );
 }
 
 // #[test]
