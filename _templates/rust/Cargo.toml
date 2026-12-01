@@ -6,6 +6,7 @@ edition = "2024"
 [dependencies]
 clap = { workspace = true }
 simplelog = { workspace = true }
+common = { workspace = true }
 
 [dev-dependencies]
 claim = { workspace = true }
