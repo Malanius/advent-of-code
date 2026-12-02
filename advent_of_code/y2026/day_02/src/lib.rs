@@ -1,13 +1,10 @@
 use log::debug;
 
-pub type Input = Vec<isize>;
+pub type Input = Vec<char>;
 
 #[must_use]
 pub fn parse_input(puzzle_input: &str) -> Input {
-    let input = puzzle_input
-        .lines()
-        .map(|line| line.parse().unwrap())
-        .collect();
+    let input = puzzle_input.trim().chars().collect();
     debug!("parsed input: {input:?}");
     input
 }
@@ -30,7 +27,7 @@ mod tests {
 
     #[test]
     fn parse_example() {
-        let expected: Input = todo!("parsed example input");
+        let expected: Input = vec!['o', 'b', 'b', 'v', 'b'];
         assert_eq!(parse_input(EXAMPLE_INPUT), expected);
     }
 
