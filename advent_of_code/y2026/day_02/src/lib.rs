@@ -1,6 +1,7 @@
 use std::vec;
 
 use cached::macros::cached;
+use common::itertools::count_iter;
 use log::debug;
 
 pub type Input = Vec<char>;
@@ -38,9 +39,40 @@ pub fn part1(data: &Input) -> usize {
     })
 }
 
+pub fn find_farthest_wp(curr: &char, rem: &Vec<&char>) -> (usize, char) {
+    let mut fart_dist = 0;
+    let mut fart_wp = 'r';
+    for wp in rem {
+        let dist = distance_to_next_waypoint(*curr, **wp);
+        if dist > fart_dist {
+            fart_dist = dist;
+            fart_wp = **wp;
+        }
+    }
+    debug!("farthest from {curr} in {rem:?} is '{fart_wp}' at distance {fart_dist}");
+    (fart_dist, fart_wp)
+}
+
 #[must_use]
 pub fn part2(data: &Input) -> usize {
-    todo!()
+    let mut wp_counts = count_iter(data);
+    debug!("WP counts: {:?}", wp_counts);
+    let mut current_wp = 'r';
+    let mut distance = 0;
+
+    while !wp_counts.is_empty() {
+        let rem: Vec<_> = wp_counts.keys().copied().collect();
+        let (fart_dist, fart_wp) = find_farthest_wp(&current_wp, &rem);
+        let count = wp_counts.remove(&fart_wp).unwrap();
+        distance += fart_dist + (count - 1) * WAYPOINTS.len();
+        current_wp = fart_wp;
+        debug!(
+            "current WP: {current_wp}, distance: {distance}, remaining: {:?}",
+            wp_counts
+        );
+    }
+
+    distance
 }
 
 #[cfg(test)]
@@ -80,9 +112,26 @@ mod tests {
     }
 
     #[test]
-    #[ignore = "not solved yet"]
-    fn part2_example() {
-        let expected: usize = todo!("part 2 answer from the puzzle text");
-        assert_eq!(part2(&parse_input(EXAMPLE_INPUT)), expected);
+    fn part2_example_1() {
+        let expected: usize = 32;
+        assert_eq!(part2(&parse_input("rybryb")), expected);
+    }
+
+    #[test]
+    fn part2_example_2() {
+        let expected: usize = 33;
+        assert_eq!(part2(&parse_input("vrvbvg")), expected);
+    }
+
+    #[test]
+    fn part2_example_3() {
+        let expected: usize = 55;
+        assert_eq!(part2(&parse_input("groovyyoyo")), expected);
+    }
+
+    #[test]
+    fn part2_example_4() {
+        let expected: usize = 103;
+        assert_eq!(part2(&parse_input("roygbvroygbvroygbv")), expected);
     }
 }

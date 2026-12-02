@@ -12,8 +12,7 @@ fn part1_data() {
 }
 
 #[test]
-#[ignore = "no accepted answer yet"]
 fn part2_data() {
-    let expected: usize = todo!("accepted part 2 answer");
+    let expected: usize = 6313;
     assert_eq!(part2(&parse_input(DATA_INPUT)), expected);
 }
