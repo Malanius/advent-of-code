@@ -1,0 +1,14 @@
+[package]
+name = "aoc_2026_day_02"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+log = { workspace = true }
+common = { workspace = true }
+
+[dev-dependencies]
+claims = { workspace = true }
+
+[lints]
+workspace = true
