@@ -6,6 +6,7 @@ edition = "2024"
 [dependencies]
 log = { workspace = true }
 common = { workspace = true }
+cached = "4.2.0"
 
 [dev-dependencies]
 claims = { workspace = true }

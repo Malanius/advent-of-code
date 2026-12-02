@@ -6,9 +6,8 @@ use aoc_2026_day_02::{parse_input, part1, part2};
 const DATA_INPUT: &str = include_str!("../data.txt");
 
 #[test]
-#[ignore = "no accepted answer yet"]
 fn part1_data() {
-    let expected: usize = todo!("accepted part 1 answer");
+    let expected: usize = 3798;
     assert_eq!(part1(&parse_input(DATA_INPUT)), expected);
 }
 
